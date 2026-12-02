@@ -5,7 +5,7 @@ def controlar_contraseña(clave):
 
     #contraseña segura 12 carácteres, símbolos, números y letras
     if len(clave) < 12:
-        errores.append("tener al menos 12 carácteres")
+        errores.append("Tener al menos 12 carácteres")
 
     mayuscula = False
     minuscula = False
@@ -64,7 +64,7 @@ def registrar_usuario():
             break #sale del bucle
 
     while True:
-        nueva_clave = input("Cree una contraseña de 12 caracteres con números, mayúsculas, minúsculas y símbolos: ")
+        nueva_clave = input("Cree una contraseña de al menos 12 caracteres con números, mayúsculas, minúsculas y símbolos: ")
         lista_errores = controlar_contraseña(nueva_clave)
 
         if len(lista_errores) == 0:
