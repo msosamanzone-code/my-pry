@@ -8,9 +8,11 @@ def controlar_contraseña(clave):
         errores.append("tener al menos 12 carácteres")
 
     mayuscula = False
+    minuscula = False
     numero = False
     simbolo = False
     mayusculas = "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ"
+    minusculas = "abcdefghijklmnñopqrstuvwxyz"
     numeros = "0123456789"
     simbolos = "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
 
