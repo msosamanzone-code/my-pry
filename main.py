@@ -20,6 +20,9 @@ def controlar_contraseña(clave):
         if letra in mayusculas:
             mayuscula = True
             
+        if letra in minusculas:
+            minuscula = True
+
         if letra in numeros:
             numero = True
 
@@ -28,6 +31,9 @@ def controlar_contraseña(clave):
 
     if not mayuscula:
         errores.append("Incluir al menos una mayúscula")
+
+    if not minuscula:
+        errores.append("Incluir al menos una minúscula")
 
     if not numero:
         errores.append("Incluir al menos un número")
@@ -58,7 +64,7 @@ def registrar_usuario():
             break #sale del bucle
 
     while True:
-        nueva_clave = input("Cree una contraseña: ")
+        nueva_clave = input("Cree una contraseña de 12 caracteres con números, mayúsculas, minúsculas y símbolos: ")
         lista_errores = controlar_contraseña(nueva_clave)
 
         if len(lista_errores) == 0:
