@@ -8,4 +8,3 @@ if GITHUB > VSC:
   print("Aguante GitHub")
 else:
   print("GitHub lcdth")
-pritn("lpm")
