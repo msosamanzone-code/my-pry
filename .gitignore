@@ -1,0 +1,15 @@
+﻿################################################################################
+# Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
+################################################################################
+
+/.env
+/.vs/PythonSettings.json
+/.vs/VSC/FileContentIndex/204e408f-c7b8-4139-8a4a-382ba745d89f.vsidx
+/.vs/VSC/FileContentIndex/09656e35-335f-453a-9f3f-fb14850823c1.vsidx
+/.vs/VSC/FileContentIndex/452d74f6-30f7-4f26-9938-0dab37766f71.vsidx
+/.vs/VSC/FileContentIndex/fc21ab31-5ba1-4e87-acda-c44fbdcf4b1d.vsidx
+/__pycache__/clima_actual.cpython-315.pyc
+/.vs/VSC/FileContentIndex/6633b695-2dd9-41f3-bee6-8656ae2f3cf6.vsidx
+/.vs/slnx.sqlite-journal
+/.vs/VSC/FileContentIndex/a9115917-189b-4fd5-a553-759591a3a8ad.vsidx
+/.vs/VSC/FileContentIndex/ccc0568e-e3eb-40a2-b488-8d2a47c2324e.vsidx
