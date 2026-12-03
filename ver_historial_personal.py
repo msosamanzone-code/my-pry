@@ -1,4 +1,9 @@
 import csv
+import os
+from datetime import datetime
+import requests
+from dotenv import load_dotenv
+
 def ver_historial_personal(usuario_actual):
 
     ciudad = input("Ingrese una ciudad: ").strip()
