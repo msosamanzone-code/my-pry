@@ -120,7 +120,7 @@ def menu_principal(usuario_actual):
         elif opcion == "3":
             print(">> [Acá irán las estadísticas]")
         elif opcion == "4":
-            consultar_ia.consultar_IA(usuario_actual)
+            consejo_ia.consultar_IA(usuario_actual)
         elif opcion == "5":
             print(">> [Acá irá Acerca de...]")
         elif opcion == "6":
