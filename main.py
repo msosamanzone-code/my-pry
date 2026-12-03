@@ -1,5 +1,6 @@
 import csv
 import clima_actual
+import consejo_IA
 
 def controlar_contraseña(clave):
     errores = [] #lista que guarda los errores acumulados
