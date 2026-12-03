@@ -150,6 +150,6 @@ while True:
         print("¡Adiós!")
         break
     else:
-        print("Opción no válida, hintente de nuevo.")
+        print("Opción no válida, intente de nuevo.")
 
 
