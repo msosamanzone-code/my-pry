@@ -121,7 +121,7 @@ def menu_principal(usuario_actual):
         elif opcion == "3":
             print(">> [Acá irán las estadísticas]")
         elif opcion == "4":
-            consejo_IA.consultar_IA(usuario_actual)
+            consejo_IA.consejo_ia(clima_actual.consultar_clima(usuario_actual).temp, clima_actual.consultar_clima(usuario_actual).condicion, clima_actual.consultar_clima(usuario_actual).viento_kmh, clima_actual.consultar_clima(usuario_actual).humedad)
         elif opcion == "5":
             print(">> [Acá irá Acerca de...]")
         elif opcion == "6":
