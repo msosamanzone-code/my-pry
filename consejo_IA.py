@@ -1,7 +1,11 @@
 # ==========================
 # CONSEJOS IA SIMULADOS
 # ==========================
-
+import csv
+import os
+from datetime import datetime
+import requests
+from dotenv import load_dotenv
 def consejo_ia(temp, clima, viento, humedad):
 
     clima = clima.lower()
