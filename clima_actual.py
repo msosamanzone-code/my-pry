@@ -58,7 +58,6 @@ def consultar_clima(usuario_actual):
         return
 
     datos = obtener_clima_ciudad_owm(ciudad, api_key)
-    print(datos)
 
     if datos is None:
         return
@@ -92,4 +91,4 @@ def consultar_clima(usuario_actual):
         humedad,
         viento_kmh
     )
-    print("Consulta guardada exitosamente en historial_global.csv.")
+    print("Consulta guardada exitosamente en tu historial")
