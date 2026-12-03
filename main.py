@@ -1,4 +1,6 @@
 import csv
+import clima_actual
+
 def controlar_contraseña(clave):
     errores = [] #lista que guarda los errores acumulados
 
@@ -112,7 +114,7 @@ def menu_principal(usuario_actual):
         opcion = input("Elije una opción (1 a 6): ")
 
         if opcion == "1":
-            print(">> [Acá irá el clima]")
+            clima_actual.consultar_clima(usuario_actual)
         elif opcion == "2":
             print(">> Acá irá el clima")
         elif opcion == "3":

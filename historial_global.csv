@@ -1,1 +1,4 @@
 NombreDeUsuario,Ciudad,Fecha_Hora,Temperatura_C,Condicion_Clima,Humedad_Porcentaje,Viento_kmh
+Marcelino,Pergamino,2026-12-03 01:01:46,13.3,nubes dispersas,65,1.6
+Marcelino,Bariloche,2026-12-03 01:05:25,10.9,cielo claro,35,7.4
+Marcelino,Buenos,2026-12-03 01:11:40,13.1,lluvia moderada,82,9.1
