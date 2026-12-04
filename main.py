@@ -2,6 +2,9 @@ import csv
 import clima_actual
 import consejo_IA
 import ver_historial_personal
+import consejo_IA
+
+
 def controlar_contraseña(clave):
     errores = [] #lista que guarda los errores acumulados
 
@@ -121,7 +124,7 @@ def menu_principal(usuario_actual):
         elif opcion == "3":
             print(">> [Acá irán las estadísticas]")
         elif opcion == "4":
-            consejo_IA.consejo_ia(clima_actual.consultar_clima(usuario_actual).temp, clima_actual.consultar_clima(usuario_actual).condicion, clima_actual.consultar_clima(usuario_actual).viento_kmh, clima_actual.consultar_clima(usuario_actual).humedad)
+            consejo_IA.menu_ia(usuario_actual)
         elif opcion == "5":
             print(">> [Acá irá Acerca de...]")
         elif opcion == "6":
