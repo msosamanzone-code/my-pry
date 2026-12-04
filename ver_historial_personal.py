@@ -28,7 +28,7 @@ def ver_historial_personal(usuario_actual):
             for fila in lector:
 
                 if (
-                    fila["Usuario"].lower() == usuario_actual.lower()
+                    fila["NombreDeUsuario"].lower() == usuario_actual.lower()
                     and
                     fila["Ciudad"].lower() == ciudad.lower()
                 ):
@@ -44,7 +44,7 @@ def ver_historial_personal(usuario_actual):
         return
 
     consultas.sort(
-        key=lambda fila: fila["FechaHora"],
+        key=lambda fila: fila["Fecha_Hora"],
         reverse=True
     )
 
@@ -52,7 +52,7 @@ def ver_historial_personal(usuario_actual):
 
     for consulta in consultas:
 
-        fecha_hora = consulta["FechaHora"]
+        fecha_hora = consulta["Fecha_Hora"]
 
         fecha = fecha_hora[:10]
         hora = fecha_hora[11:]
