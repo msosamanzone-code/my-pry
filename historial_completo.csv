@@ -1,0 +1,12 @@
+NombreDeUsuario,Ciudad,Fecha_Hora,Temperatura_C,Condicion_Clima,Humedad_Porcentaje,Viento_kmh
+Marcelino,Pergamino,2026-12-03 01:01:46,13.3,nubes dispersas,65,1.6
+Marcelino,Bariloche,2026-12-03 01:05:25,10.9,cielo claro,35,7.4
+Marcelino,Buenos,2026-12-03 01:11:40,13.1,lluvia moderada,82,9.1
+Marcelino,Chicago,2026-12-03 19:56:25,13.3,muy nuboso,82,14.8
+Marcelino,Buenos Aires,2026-12-03 19:57:52,21.3,cielo claro,38,9.3
+Marcelino,Miami,2026-12-03 20:16:59,26.6,nubes dispersas,85,18.5
+Marcelino,Formosa,2026-12-03 20:19:57,21.1,nubes,70,16.7
+MartinaSM,Resistencia,2026-12-03 21:24:12,20.1,cielo claro,52,13.0
+MartinaSM,Resistencia,2026-12-03 21:30:25,20.1,cielo claro,53,13.0
+MartinaSM,Resistencia,2026-12-03 22:40:46,18.3,cielo claro,68,7.4
+MartinaSM,Buenos Aires,2026-12-03 22:45:27,18.5,nubes,48,1.6
