@@ -11,7 +11,7 @@ load_dotenv() #carga las variables del archivo .env
 def ultima_consulta(usuario_actual, archivo = "historial_global.csv"):
     ultima = None
     try:
-        with open(archivo, "r", newline = "") as f:
+        with open(archivo, "r", newline = "", encoding="utf-8") as f:
             lector = csv.DictReader(f)
 
             for fila in lector:

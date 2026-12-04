@@ -13,3 +13,7 @@
 /.vs/slnx.sqlite-journal
 /.vs/VSC/FileContentIndex/a9115917-189b-4fd5-a553-759591a3a8ad.vsidx
 /.vs/VSC/FileContentIndex/ccc0568e-e3eb-40a2-b488-8d2a47c2324e.vsidx
+
+.vs/
+.env
+.venv/

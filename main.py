@@ -1,8 +1,9 @@
 import csv
 import clima_actual
-import consejo_IA
 import ver_historial_personal
+import Estadisticas_globales_e_historial
 import consejo_IA
+import acerca_de
 
 
 def controlar_contraseña(clave):
@@ -122,7 +123,7 @@ def menu_principal(usuario_actual):
         elif opcion == "2":
             ver_historial_personal.ver_historial_personal(usuario_actual)  
         elif opcion == "3":
-            print(">> [Acá irán las estadísticas]")
+            print(Estadisticas_globales_e_historial.estadisticas_globales())
         elif opcion == "4":
             consejo_IA.menu_ia(usuario_actual)
         elif opcion == "5":
