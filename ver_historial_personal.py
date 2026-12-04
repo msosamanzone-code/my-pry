@@ -28,7 +28,7 @@ def ver_historial_personal(usuario_actual):
             for fila in lector:
 
                 if (
-                    fila["Usuario"].lower() == usuario_actual.lower()
+                    fila["NombreDeUsuario"].lower() == usuario_actual.lower()
                     and
                     fila["Ciudad"].lower() == ciudad.lower()
                 ):
