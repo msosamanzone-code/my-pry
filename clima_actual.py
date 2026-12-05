@@ -26,7 +26,7 @@ def obtener_clima_ciudad_owm(ciudad, api_key):
 
 def guardar_en_historial(usuario, ciudad, fecha_hora, temperatura, condicion, humedad, viento_kmh):
     archivo = "historial_global.csv"
-    encabezados = ["NombreDelUsuario",
+    encabezados = ["NombreDeUsuario",
                    "Ciudad",
                    "Fecha/Hora completa",
                    "Temperatura_C",
@@ -37,7 +37,7 @@ def guardar_en_historial(usuario, ciudad, fecha_hora, temperatura, condicion, hu
     #evaluamos si el archivo no existe o si está vacío (0 bytes)
     escribir_encabezado = not os.path.exists(archivo) or os.path.getsize(archivo) == 0
 
-    with open(archivo, "a", newline = "") as f:
+    with open(archivo, "a", newline = "", encoding = "utf-8") as f:
         escritor = csv.writer(f)
         if escribir_encabezado:
             escritor.writerow(encabezados)

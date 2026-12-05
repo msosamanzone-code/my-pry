@@ -8,7 +8,7 @@ def estadisticas_globales():
 
     try:
         
-        with open("historial_global.csv", "r") as archivo:
+        with open("historial_global.csv", "r", encoding="utf-8") as archivo:
             lector = csv.DictReader(archivo)
 
             for fila in lector:

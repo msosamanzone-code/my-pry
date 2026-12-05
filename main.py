@@ -1,7 +1,7 @@
 import csv
 import clima_actual
 import ver_historial_personal
-import Estadisticas_globales_e_historial
+import estadisticas_globales_e_historial
 import consejo_IA
 import acerca_de
 
@@ -54,13 +54,14 @@ def registrar_usuario():
         nuevo_usuario = input("Elija un nombre de usuario: ")
         repetido = False
 
-        #Abrimos el csv en modo lectora (r) para revisar los usuarios registrados
-        with open("usuarios_simulados.csv", "r", newline = "") as f:
-            lector = csv.DictReader(f)
-
-            for fila in lector:
-                if fila["username"] == nuevo_usuario:
-                    repetido = True
+        try:
+            with open("usuarios_simulados.csv", "r", newline="", encoding="utf-8") as f:
+                lector = csv.DictReader(f)
+                for fila in lector:
+                    if fila.get("username") == nuevo_usuario:
+                        repetido = True
+        except FileNotFoundError:
+            pass
 
         if nuevo_usuario == "":
             print("Debe escribir un nombre de usuario.")
@@ -91,17 +92,20 @@ def registrar_usuario():
             print("Aquí tiene un ejemplo de contraseña segura: Clima_2376@%Lluvia.")
 
 def iniciar_sesion():
-    usuario = input("Usuario: ")
-    clave = input("Contraseña: ")
+    usuario = input("Usuario: ").strip()
+    clave = input("Contraseña: ").strip()
 
-    #Abrimos el csv en modo lectura (r)
-    with open("usuarios_simulados.csv", "r", newline = "") as f:
-        lector = csv.DictReader(f)
+    try:
+        with open("usuarios_simulados.csv", "r", newline="", encoding="utf-8") as f:
+            lector = csv.DictReader(f)
 
-        for fila in lector:
-            if fila["username"] == usuario and fila["password_simulada"] == clave:
-                print(f"¡Bienvenido {usuario}!")
-                return usuario
+            for fila in lector:
+                if fila.get("username") == usuario and fila.get("password_simulada") == clave:
+                    print(f"¡Bienvenido {usuario}!")
+                    return usuario
+    except FileNotFoundError:
+        print("Aún no hay usuarios registrados. Por favor, regístrese primero (Opción 2).")
+        return None
 
     print("Usuario o contraseña incorrectos.")
     return None
@@ -109,25 +113,25 @@ def iniciar_sesion():
 def menu_principal(usuario_actual):
     while True:
         print("\n=== MENÚ PRINCIPAL (Usuario: " + usuario_actual + ") ===")
-        print("1. Consultar clima actual y guardar en historial global")
-        print("2. Ver mi historial personal de consultas por ciudad")
-        print("3. Estadísticas globales de uso y exportar historial completo")
+        print("1. Consultar clima actual")
+        print("2. Mi historial personal de consultas por ciudad")
+        print("3. Mis estadísticas globales de uso. Exportar historial completo")
         print("4. Consejo IA - ¿Cómo me visto hoy?")
         print("5. Acerca de...")
         print("6. Cerrar sesión")
 
-        opcion = input("Elije una opción (1 a 6): ")
+        opcion = input("Elije una opción (1 a 6): ").strip()
 
         if opcion == "1":
             clima_actual.consultar_clima(usuario_actual)
         elif opcion == "2":
             ver_historial_personal.ver_historial_personal(usuario_actual)  
         elif opcion == "3":
-            print(Estadisticas_globales_e_historial.estadisticas_globales())
+            estadisticas_globales_e_historial.estadisticas_globales()
         elif opcion == "4":
             consejo_IA.menu_ia(usuario_actual)
         elif opcion == "5":
-            print(">> [Acá irá Acerca de...]")
+            acerca_de.acerca_de()
         elif opcion == "6":
             print("Cerrando sesión...")
             break
@@ -141,7 +145,7 @@ while True:
     print("2. Registrar nuevo usuario")
     print("3. Salir")
 
-    opcion = input("Elija una opción (1 a 3): ")
+    opcion = input("Elija una opción (1 a 3): ").strip()
 
     if opcion == "1":
         usuario = iniciar_sesion()
