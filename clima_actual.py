@@ -28,7 +28,7 @@ def guardar_en_historial(usuario, ciudad, fecha_hora, temperatura, condicion, hu
     archivo = "historial_global.csv"
     encabezados = ["NombreDeUsuario",
                    "Ciudad",
-                   "Fecha/Hora completa",
+                   "Fecha_Hora",
                    "Temperatura_C",
                    "Condicion_Clima",
                    "Humedad_Porcentaje",

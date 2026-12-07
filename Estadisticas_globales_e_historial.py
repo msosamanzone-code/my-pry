@@ -1,4 +1,5 @@
 import csv
+import shutil
 
 def estadisticas_globales():
     print("Estadisticas Globales de Uso")
@@ -47,8 +48,12 @@ def estadisticas_globales():
         print("Numero total de consultas:", total_consultas)
         print("Temperatura promedio registrada:", round(promedio_temp, 2), "°C")
         print("Ciudad mas consultada:", ciudad_mas_consultada, "(", max_consultas, "consultas )")
-        print("Archivo 'historial_global.csv' verificado y listo para graficos.")
-        
+        try:
+            shutil.copyfile("historial_global.csv", "historial_completo.csv")
+            print("Historial completo exportado a 'historial_completo.csv'.")
+        except OSError as error:
+            print(f"No se pudo exportar el historial: {error}")
+
 
     except FileNotFoundError:
         print("Todavia no existe el archivo 'historial_global.csv'.")

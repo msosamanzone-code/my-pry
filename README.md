@@ -7,7 +7,7 @@ Aplicación de consola desarrollada en Python 3 para el **Challenge Tecnológico
 ## Estructura del Proyecto y Funciones
 
 * `main.py`: Punto de entrada de la aplicación.
-  * `controlar_contraseña(clave)`: Valida que la clave cumpla con 5 criterios de seguridad (mínimo 12 caracteres, mayúscula, minúscula, número y símbolo) y devuelve los errores detectados.
+  * `controlar_contraseña(clave)`: Valida que la clave cumpla con 5 criterios de seguridad (mínimo 12 caracteres y al menos una mayúscula, una minúscula, un número y un símbolo) y devuelve los errores detectados.
   * `registrar_usuario()`: Verifica que el nombre de usuario no exista en `usuarios_simulados.csv`, exige una contraseña segura brindando sugerencias si es débil y realiza el auto-login.
   * `iniciar_sesion()`: Verifica las credenciales ingresadas contra `usuarios_simulados.csv`.
   * `menu_principal(usuario_actual)`: Controla la navegación entre las 6 opciones principales del sistema una vez iniciada la sesión.
@@ -25,7 +25,7 @@ Aplicación de consola desarrollada en Python 3 para el **Challenge Tecnológico
   * `menu_ia(usuario_actual)`: Valida la clave de API, recupera la última consulta del usuario y muestra la recomendación generada.
 * `acerca_de.py`: Documentación interna en consola.
   * `acerca_de()`: Presenta la guía de uso de ambos menús, la explicación de la arquitectura interna (incluyendo la advertencia educativa sobre simulación de usuarios frente al uso real de *hashing*) y los integrantes del equipo.
-* `usuarios_simulados.csv`: Archivo CSV de persistencia de usuarios registrados (`username`, `password_simulada`).
+* `usuarios_simulados.csv`: Archivo CSV de registro de usuarios (`username`, `password_simulada`).
 * `historial_global.csv`: Archivo CSV consolidado con todas las consultas climáticas realizadas por los usuarios.
 * `.env.example`: Plantilla de ejemplo con las variables de entorno requeridas para ejecutar la aplicación.
 

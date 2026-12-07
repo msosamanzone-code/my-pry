@@ -1,7 +1,7 @@
 import csv
 import clima_actual
 import ver_historial_personal
-import estadisticas_globales_e_historial
+import Estadisticas_globales_e_historial as estadisticas_globales_e_historial
 import consejo_IA
 import acerca_de
 
@@ -76,7 +76,7 @@ def registrar_usuario():
 
         if len(lista_errores) == 0:
             #Abrimos el csv en modo agregar (a = append) para agregar la contraseña
-            with open("usuarios_simulados.csv", "a", newline = "") as f:
+            with open("usuarios_simulados.csv", "a", newline="", encoding="utf-8") as f:
                 escritor = csv.writer(f)
                 escritor.writerow([nuevo_usuario, nueva_clave])
 

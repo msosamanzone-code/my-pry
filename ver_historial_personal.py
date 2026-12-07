@@ -44,7 +44,7 @@ def ver_historial_personal(usuario_actual):
         return
 
     consultas.sort(
-        key=lambda fila: fila["Fecha/Hora completa"],
+        key=lambda fila: fila["Fecha_Hora"],
         reverse=True
     )
 
@@ -52,7 +52,7 @@ def ver_historial_personal(usuario_actual):
 
     for consulta in consultas:
 
-        fecha_hora = consulta["Fecha/Hora completa"]
+        fecha_hora = consulta["Fecha_Hora"]
 
         fecha = fecha_hora[:10]
         hora = fecha_hora[11:]
