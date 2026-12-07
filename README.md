@@ -4,14 +4,27 @@ Aplicación de consola desarrollada en Python 3 para el **Challenge Tecnológico
 
 ---
 
-## Estructura del Proyecto
+## Estructura del Proyecto y Funciones
 
-* `main.py`: Punto de entrada de la aplicación. Gestiona el Menú de Acceso (inicio de sesión y registro con validación de seguridad) y el Menú Principal.
-* `clima_actual.py`: Conexión con la API de OpenWeatherMap, visualización de los datos meteorológicos y almacenamiento de cada consulta en `historial_global.csv`.
-* `ver_historial_personal.py`: Filtra y ordena cronológicamente las consultas históricas del usuario logueado para una ciudad determinada.
-* `estadisticas_globales_e_historial.py`: Procesa `historial_global.csv` para calcular el total de consultas realizadas, la temperatura promedio global y la ciudad más consultada.
-* `consejo_IA.py`: Recupera la última consulta climática del usuario y consulta la API de Google Gemini para generar una recomendación práctica de vestimenta.
-* `acerca_de.py`: Presenta la guía de uso de ambos menús, la explicación de la arquitectura interna (incluyendo la advertencia educativa sobre simulación de usuarios frente al uso real de *hashing*) y los créditos del equipo.
+* `main.py`: Punto de entrada de la aplicación.
+  * `controlar_contraseña(clave)`: Valida que la clave cumpla con 5 criterios de seguridad (mínimo 12 caracteres, mayúscula, minúscula, número y símbolo) y devuelve los errores detectados.
+  * `registrar_usuario()`: Verifica que el nombre de usuario no exista en `usuarios_simulados.csv`, exige una contraseña segura brindando sugerencias si es débil y realiza el auto-login.
+  * `iniciar_sesion()`: Verifica las credenciales ingresadas contra `usuarios_simulados.csv`.
+  * `menu_principal(usuario_actual)`: Controla la navegación entre las 6 opciones principales del sistema una vez iniciada la sesión.
+* `clima_actual.py`: Gestión de consultas meteorológicas en tiempo real.
+  * `obtener_clima_ciudad_owm(ciudad, api_key)`: Realiza la petición HTTP a la API de OpenWeatherMap manejando errores de autenticación (401), ciudad inexistente (404) y fallos de red.
+  * `guardar_en_historial(...)`: Registra cada consulta en `historial_global.csv` creando los encabezados automáticamente si el archivo no existe.
+  * `consultar_clima(usuario_actual)`: Orquesta la entrada de ciudad, muestra los datos climáticos en pantalla (temperatura, sensación térmica, condición, humedad y viento en km/h) y guarda el registro.
+* `ver_historial_personal.py`: Consulta filtrada del historial del usuario.
+  * `ver_historial_personal(usuario_actual)`: Filtra `historial_global.csv` por el usuario activo y la ciudad solicitada, ordenando los resultados de más reciente a más antiguo.
+* `estadisticas_globales_e_historial.py`: Análisis global de uso.
+  * `estadisticas_globales()`: Recorre `historial_global.csv` para calcular el total de consultas, la temperatura promedio global y la ciudad más consultada, verificando el CSV fuente para los gráficos.
+* `consejo_IA.py`: Asistente de vestimenta con Inteligencia Artificial.
+  * `ultima_consulta(usuario_actual, archivo)`: Busca la última consulta climática registrada por el usuario logueado en `historial_global.csv`.
+  * `obtener_consejo_ia(api_key, temperatura, condicion_clima, viento, humedad)`: Construye el prompt con los datos climáticos y consulta la API de Google Gemini (`gemini-3.5-flash-lite`) capturando excepciones sin interrumpir la app.
+  * `menu_ia(usuario_actual)`: Valida la clave de API, recupera la última consulta del usuario y muestra la recomendación generada.
+* `acerca_de.py`: Documentación interna en consola.
+  * `acerca_de()`: Presenta la guía de uso de ambos menús, la explicación de la arquitectura interna (incluyendo la advertencia educativa sobre simulación de usuarios frente al uso real de *hashing*) y los integrantes del equipo.
 * `usuarios_simulados.csv`: Archivo CSV de persistencia de usuarios registrados (`username`, `password_simulada`).
 * `historial_global.csv`: Archivo CSV consolidado con todas las consultas climáticas realizadas por los usuarios.
 * `.env.example`: Plantilla de ejemplo con las variables de entorno requeridas para ejecutar la aplicación.
