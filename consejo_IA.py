@@ -44,7 +44,7 @@ def obtener_consejo_ia(api_key, temperatura, condicion_clima, viento, humedad):
 def menu_ia(usuario_actual):
     api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
-        print("Error: No se encontró a API")
+        print("Falta GEMINI_API_KEY en el archivo .env para usar el consejo IA.")
         return
 
     consulta = ultima_consulta(usuario_actual)

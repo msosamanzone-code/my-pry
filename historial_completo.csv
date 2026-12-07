@@ -1,0 +1,49 @@
+NombreDeUsuario,Ciudad,Fecha_Hora,Temperatura_C,Condicion_Clima,Humedad_Porcentaje,Viento_kmh
+Marcelino,Pergamino,2026-12-03 01:01:46,13.3,nubes dispersas,65,1.6
+Marcelino,Bariloche,2026-12-03 01:05:25,10.9,cielo claro,35,7.4
+Marcelino,Buenos,2026-12-03 01:11:40,13.1,lluvia moderada,82,9.1
+Marcelino,Chicago,2026-12-03 19:56:25,13.3,muy nuboso,82,14.8
+Marcelino,Buenos Aires,2026-12-03 19:57:52,21.3,cielo claro,38,9.3
+Marcelino,Miami,2026-12-03 20:16:59,26.6,nubes dispersas,85,18.5
+Marcelino,Formosa,2026-12-03 20:19:57,21.1,nubes,70,16.7
+Marcelino,Miami,2026-12-03 22:51:59,26.3,nubes dispersas,87,22.2
+Marcelino,San Luis,2026-12-03 23:13:41,18.1,nubes,63,11.5
+Marcelino,Hollywood,2026-12-05 18:54:15,19.2,cielo claro,33,13.0
+Marcelino,Buenos Aires,2026-12-05 18:54:32,27.4,lluvia ligera,36,13.0
+Marcelino,Córdoba,2026-12-05 18:54:56,26.7,algo de nubes,51,31.5
+Marcelino,Rome,2026-12-05 18:55:09,5.4,nubes,86,20.4
+Marcelino,Greece,2026-12-05 18:55:15,6.9,algo de nubes,84,3.2
+Marcelino,Paris,2026-12-05 18:55:27,4.8,llovizna ligera,90,7.4
+Marcelino,Madrid,2026-12-05 18:55:33,4.7,bruma,100,3.7
+Marcelino,Dubai,2026-12-05 18:55:43,21.7,cielo claro,70,9.3
+Marcelino,Pergamino,2026-12-05 18:55:52,25.5,lluvia ligera,44,6.4
+Marcelino,Junín,2026-12-05 18:57:20,28.7,nubes,27,21.9
+Marcelino,Acapulco de Juárez,2026-12-05 18:57:29,30.1,cielo claro,73,11.3
+Marcelino,Innichen,2026-12-05 18:57:41,-3.6,cielo claro,82,1.1
+Marcelino,Dubai,2026-12-05 18:57:56,21.7,cielo claro,70,9.3
+Marcelino,Rosario,2026-12-05 18:58:07,24.4,cielo claro,51,9.3
+Marcelino,Caba,2026-12-05 18:58:12,25.2,nubes,77,16.9
+Marcelino,Lima,2026-12-05 18:58:26,27.7,cielo claro,65,25.9
+Marcelino,Montevideo,2026-12-05 18:58:31,25.9,cielo claro,49,22.2
+Marcelino,Asunción,2026-12-05 18:58:41,24.9,muy nuboso,84,24.1
+Marcelino,Cambridge,2026-12-05 18:58:56,5.0,nubes,87,14.8
+Marcelino,London,2026-12-05 18:59:08,8.7,nubes,93,7.4
+Marcelino,Chicago,2026-12-05 18:59:21,11,nubes,92,4.8
+Marcelino,San Juan,2026-12-05 18:59:33,31.7,cielo claro,23,19.3
+Marcelino,Mongolia,2026-12-05 18:59:43,-20.6,cielo claro,97,5.7
+Marcelino,Frankfurt am Main,2026-12-05 19:00:03,0.5,algo de nubes,95,11.1
+Marcelino,Pergamino,2026-12-05 19:00:12,25.5,lluvia ligera,44,6.4
+MartinaSM,Resistencia,2026-12-03 21:24:12,20.1,cielo claro,52,13.0
+MartinaSM,Resistencia,2026-12-03 21:30:25,20.1,cielo claro,53,13.0
+MartinaSM,Resistencia,2026-12-03 22:40:46,18.3,cielo claro,68,7.4
+MartinaSM,Buenos Aires,2026-12-03 22:45:27,18.5,nubes,48,1.6
+MartinaSM,Egypt,2026-12-03 23:10:30,9.1,muy nuboso,81,9.1
+MartinaSM,Brasília,2026-12-03 23:11:04,21.5,algo de nubes,73,7.4
+MartinaSM,Valencia,2026-12-03 23:11:26,10.1,nubes,92,1.0
+MartinaSM,Okinawa,2026-12-03 23:11:47,24.8,nubes dispersas,69,13.0
+MartinaSM,Hiroshima,2026-12-03 23:11:59,11.5,cielo claro,68,4.0
+MartinaSM,Nagasaki,2026-12-03 23:12:13,14.9,nubes dispersas,87,3.3
+MartinaSM,Chernobyl,2026-12-03 23:12:49,1.0,nubes,95,16.3
+MartinaSM,London,2026-12-04 18:07:43,8.7,nubes,93,5.5
+MartinaSM,Tokyo,2026-12-04 18:08:35,12.2,muy nuboso,81,7.4
+MartinaSM,Resistencia,2026-12-05 22:30:13,24.3,cielo claro,91,7.4

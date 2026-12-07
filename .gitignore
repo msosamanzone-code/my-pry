@@ -18,3 +18,5 @@
 .env
 .venv/
 /.vs/slnx.sqlite
+__pycache__/
+*.py[cod]
