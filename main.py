@@ -1,7 +1,7 @@
 import csv
 import clima_actual
 import ver_historial_personal
-import estadisticas_globales_e_historial
+import Estadisticas_globales_e_historial as estadisticas_globales_e_historial
 import consejo_IA
 import acerca_de
 
